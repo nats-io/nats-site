@@ -7,7 +7,7 @@ aliases:
   - /download/nats-streaming-server/
 ---
 
-The NATS Server, its [clients](#clients), and community [connectors and utilities](#connectors-and-utilities). The [documentation](https://docs.nats.io) covers getting started.
+The NATS.io Server, its [clients](#clients), and community [connectors and utilities](#connectors-and-utilities). The [documentation](https://docs.nats.io) covers getting started.
 
 {{< servers >}}
 The Nightly build is an unreleased development image, published as `synadia/nats-server:nightly` and built from upstream NATS code with nothing added ([all tags](https://hub.docker.com/r/synadia/nats-server/tags)).
