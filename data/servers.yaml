@@ -1,4 +1,4 @@
-- title: NATS.io Server
+- title: NATS Server
   org: nats-io
   repo: nats-server
   language: Go
