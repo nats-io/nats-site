@@ -1,5 +1,5 @@
 ---
-title: Download
+title: NATS.io Downloads
 # The client tables need the full column width.
 wide: true
 aliases: 
@@ -7,7 +7,7 @@ aliases:
   - /download/nats-streaming-server/
 ---
 
-The NATS Server, its [clients](#clients), and community [connectors and utilities](#connectors-and-utilities). The [documentation](https://docs.nats.io) covers getting started.
+This is the home for all NATS.io downloads: the NATS Server, its [clients](#clients), and community [connectors and utilities](#connectors-and-utilities). The [documentation](https://docs.nats.io) covers getting started.
 
 {{< servers >}}
 The Nightly build is an unreleased development image, published as `synadia/nats-server:nightly` and built from upstream NATS code with nothing added ([all tags](https://hub.docker.com/r/synadia/nats-server/tags)).
