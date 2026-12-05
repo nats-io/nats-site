@@ -1,0 +1,19 @@
+{{- /* Site-wide strip above the header, set in hugo.toml under [params.announcement]. */}}
+{{- with site.Params.announcement }}
+{{- if and .text .url }}
+{{- /* The id changes with the announcement, so dismissing one does not hide the next. */}}
+<aside class="announce" aria-label="Announcement" data-id="{{ printf "%s %s" .text .url | md5 }}">
+  <a href="{{ .url }}" target="_blank" rel="noopener">
+    <span class="wrap">
+      {{ with .label }}<span class="tag">{{ . }}</span>{{ end }}
+      <span class="msg">{{ .text }}</span>
+      <span class="cta">{{ .cta | default "Read more" }} &rarr;</span>
+    </span>
+  </a>
+  {{- /* Shown by site.js, which also handles the click. */}}
+  <button class="x" type="button" aria-label="Dismiss announcement" hidden><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+</aside>
+{{- /* Hide a dismissed announcement before first paint so it never flashes. */}}
+<script>try{var a=document.currentScript.previousElementSibling;if(localStorage.getItem('nats-announce')===a.dataset.id)a.hidden=true}catch(e){}</script>
+{{- end }}
+{{- end }}

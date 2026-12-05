@@ -1,5 +1,54 @@
 @use "tokens" as *;
 
+// Announcement strip above the header. The message is one link the width of the strip, with a
+// dismiss button over its right end; it takes the button colours so it holds contrast in both themes.
+.announce {
+  position: relative;
+  background: var(--btn);
+  color: var(--btn-ink);
+  font-size: $fs-small;
+  line-height: 1.35;
+  a { display: block; color: inherit; text-decoration: none; }
+  // The default focus ring is the strip's own colour.
+  a:focus-visible { outline-color: var(--btn-ink); outline-offset: -3px; }
+  // Plain inline flow, so on a narrow screen the call to action runs on from the message.
+  .wrap { display: block; padding-top: 8px; padding-bottom: 8px; text-align: center; text-wrap: balance; }
+  .tag {
+    margin-right: 6px;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    border: 1px solid color-mix(in srgb, currentColor 55%, transparent);
+    border-radius: 3px;
+    padding: 0 6px;
+  }
+  .cta { margin-left: 6px; font-weight: 600; white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
+  a:hover .cta { text-decoration-thickness: 2px; }
+  .x {
+    all: unset;
+    position: absolute;
+    top: 50%;
+    right: 8px;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+    border-radius: 4px;
+    cursor: pointer;
+    opacity: .8;
+    &:hover { opacity: 1; }
+    &:focus-visible { outline: 2px solid var(--btn-ink); }
+    &[hidden] { display: none; }
+  }
+  @media (max-width: $bp-phone) {
+    .tag { display: none; }
+    // Keep the message clear of the dismiss button.
+    .wrap { padding-left: 40px; padding-right: 40px; }
+  }
+}
+
 // Navy surfaces: the header and the footer.
 .top {
   position: relative;
