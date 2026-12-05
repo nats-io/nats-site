@@ -22,6 +22,13 @@ font_awesome_version = "6.5.1"
 description = "NATS is a connective technology powering modern distributed systems, unifying Cloud, On-Premise, Edge, and IoT."
 images = ["/img/new_social_nats.png"]
 
+# Site-wide announcement strip above the header. Remove this table to hide it.
+[params.announcement]
+label = "New"
+text = "Keeping your NATS system secure with post-quantum cryptography"
+cta = "Read the post"
+url = "https://www.synadia.com/blog/keeping-your-nats-system-secure-with-post-quantum-cryptography"
+
 [mediaTypes."text/netlify"]
 delimiter = ""
 

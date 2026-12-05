@@ -36,6 +36,16 @@
   const top = $('.top'), mb = $('.top .menu');
   if (mb) mb.addEventListener('click', () => mb.setAttribute('aria-expanded', top.classList.toggle('open')));
 
+  // Announcement strip: dismissing it stores that announcement's id, so a new one shows again.
+  const an = $('.announce'), ax = an && $('.x', an);
+  if (ax) {
+    ax.hidden = false;
+    ax.addEventListener('click', () => {
+      an.hidden = true;
+      try { localStorage.setItem('nats-announce', an.dataset.id); } catch (e) {}
+    });
+  }
+
   // Newsletter sign-up, posted straight to the HubSpot form.
   $$('form[data-newsletter]').forEach(form => {
     const msg = $('.newsletter-msg', form), input = $('input[type=email]', form), btn = $('button', form);
