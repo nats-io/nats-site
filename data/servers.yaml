@@ -6,8 +6,8 @@
     name: Synadia
     link: https://www.synadia.com
   release:
-    version: "2.15.3"
-    date: "2026-11-11"
+    version: "2.15.4"
+    date: "2026-12-15"
   docker: nats
   prefix: nats-server
   official: true
