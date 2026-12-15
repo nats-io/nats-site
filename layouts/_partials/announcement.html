@@ -3,7 +3,8 @@
 {{- if and .text .url }}
 {{- /* The id changes with the announcement, so dismissing one does not hide the next. */}}
 <aside class="announce" aria-label="Announcement" data-id="{{ printf "%s %s" .text .url | md5 }}">
-  <a href="{{ .url }}" target="_blank" rel="noopener">
+  {{- /* Only links to other sites open in a new tab. */}}
+  <a href="{{ .url }}"{{ if hasPrefix .url "http" }} target="_blank" rel="noopener"{{ end }}>
     <span class="wrap">
       {{ with .label }}<span class="tag">{{ . }}</span>{{ end }}
       <span class="msg">{{ .text }}</span>
