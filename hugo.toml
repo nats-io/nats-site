@@ -24,10 +24,10 @@ images = ["/img/new_social_nats.png"]
 
 # Site-wide announcement strip above the header. Remove this table to hide it.
 [params.announcement]
-label = "New"
-text = "Keeping your NATS system secure with post-quantum cryptography"
+label = "Update"
+text = "Upcoming changes to NATS server release processes"
 cta = "Read the post"
-url = "https://www.synadia.com/blog/keeping-your-nats-system-secure-with-post-quantum-cryptography"
+url = "/blog/nats-server-release-process-changes/"
 
 [mediaTypes."text/netlify"]
 delimiter = ""
