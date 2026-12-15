@@ -25,7 +25,7 @@ images = ["/img/new_social_nats.png"]
 # Site-wide announcement strip above the header. Remove this table to hide it.
 [params.announcement]
 label = "Update"
-text = "Upcoming changes to NATS server release processes"
+text = "Upcoming changes to NATS server release process"
 cta = "Read the post"
 url = "/blog/nats-server-release-process-changes/"
 
