@@ -687,6 +687,15 @@ support = "Community"
 author = "Nathan Ver Beek"
 authorHome = "https://github.com/nverbeek"
 
+[addons.streambench]
+name = "Streambench"
+home = "https://streambench.app"
+description = "Local macOS desktop GUI (Apple Silicon) for NATS JetStream: browse and tail streams, inspect durable consumers, publish to subjects, and manage KV buckets. Also supports Kafka and Redpanda."
+support = "Community"
+[[addons.streambench.authors]]
+author = "Valentin Prugnaud"
+authorHome = "https://github.com/foxted"
+
 #[addons.xxx]
 #name = ""
 #home = ""
