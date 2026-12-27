@@ -18,6 +18,15 @@ This directory is provided as a community resource. Inclusion does not constitut
 
 ### Vendor Directory
 
+#### [AceMQ](https://acemq.com/nats/support/)
+AceMQ provides support and consulting for NATS Server and JetStream.
+
+**Website:** [acemq.com](https://acemq.com/)
+
+**NATS services:** Commercial support, consulting, architecture review, upgrades and migration.
+
+**Support availability:** 24/7 support is available. Contact the vendor for service levels.
+
 #### [Luxant Solutions](https://luxantsolutions.com/)
 NATS is the first choice Luxant Solutions uses when enabling businesses to best leverage their distributed computing and communication technologies and is owned and operated by a NATS Maintainer. Whether your environment is cloud, edge, device, or on-premise, Luxant can help.
 
